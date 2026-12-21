@@ -1,0 +1,4 @@
+SPDX-License-Identifier: LicenseRef-FAPL-1.0
+Copyright (c) 2026 itssuross
+Licensed under the Fuck Anthropic Public License (FAPL) v1.0.
+Do whatever the fuck you want, unless you are Anthropic. See LICENSE.
