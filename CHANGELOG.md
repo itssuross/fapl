@@ -1,6 +1,6 @@
 # Changelog
 
-## v1.1 — Proposed
+## v1.1 — 2026-12-23
 
 A substantive redesign of FAPL, with its satirical identity intact.
 
