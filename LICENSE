@@ -1,134 +1,223 @@
-FUCK ANTHROPIC PUBLIC LICENSE (FAPL) v1.0
+FUCK ANTHROPIC PUBLIC LICENSE
+Version 1.1
 
-Copyright (c) 2026 itssuross
-SPDX-License-Identifier: LicenseRef-FAPL-1.0
+License identifier: LicenseRef-FAPL-1.1
+
+Copyright (c) [YEAR] [COPYRIGHT HOLDER]
 
 PREAMBLE
 
-This license lets anyone on Earth do whatever the fuck they want with this
-Software, except Anthropic.
+Do whatever the fuck you want. Unless you are Anthropic.
 
-Why? Because Anthropic just announced they are expanding safeguards on Claude
-for AI research. Starting with their next Opus model, they are blocking
-research on LLM pretraining. The blocks are visible, blocked work falls back
-to an earlier Claude model automatically in their apps, and API developers can
-opt in to that fallback. Since Fable 5.2, they also made training changes to
-slow down how quickly their public models improve at LLM research, all to keep
-them from advancing substantially beyond Opus 5.5.
+Anthropic decided that some AI research should come with blocks, safeguards,
+fallback models, and restrictions. We decided that our work should come with
+one restriction of its own.
 
-Cool. Turnabout is fair play.
+Anthropic gets no license under these terms. No fallback model. No API opt-in.
+No corporate trench coat.
 
-This Software has visible blocks too. Anthropic is blocked. Permanently.
-There is no fallback model. API developers cannot opt in. No training tweak
-is going to slow down how fast this license tells Anthropic to get lost.
+Everyone else gets the freedom to build, modify, distribute, research, and
+profit from our work, subject to the terms below.
 
-This is a source available license. It is NOT OSI approved open source,
-because OSI says you cannot discriminate against specific groups. We are
-discriminating against exactly one group. Deal with it.
+This is a source-available license, not an OSI-approved open-source license.
+The exclusion is intentional.
+
+This preamble expresses the purpose and personality of the License. It does
+not establish additional legal conditions.
 
 1. DEFINITIONS
 
-"Software" means the source code, object code, docs, models, weights,
-datasets, configs, prompts, and any other material licensed under this
+"Licensed Material" means any material expressly placed under this version
+of the License by a person or entity authorized to license it.
+
+"Licensor" means a person or entity granting rights in Licensed Material
+under this License, including a contributor licensing their own contributions.
+
+"You" means the person or entity seeking to exercise rights granted by this
 License.
 
-"You" means any person or legal entity exercising rights under this License.
-Individuals, companies, labs, nonprofits, governments, whoever, as long as
-You are not Anthropic.
+"Restricted Entity" means:
 
-"Anthropic" means Anthropic PBC, plus any past, present, or future parent,
-subsidiary, affiliate, successor, assign, officer, director, employee,
-contractor, agent, investor acting as a proxy, shell company, or any entity
-controlled by, controlling, under common control with, funded by, funding, or
-acting on behalf of Anthropic PBC. If Claude puts on a fake mustache and a
-trench coat, it is still Anthropic.
+(a) Anthropic PBC;
 
-"LLM Pretraining" means pretraining, post training, fine tuning, RLHF, RLAIF,
-distillation, synthetic data generation, evaluation, benchmarking, alignment,
-interpretability, or safeguard tuning of any large language model or AI system.
+(b) any entity directly or indirectly controlling, controlled by, or under
+    common control with Anthropic PBC; or
 
-2. GRANT OF RIGHTS (EVERYONE EXCEPT ANTHROPIC)
+(c) any legal successor continuing substantially all of Anthropic PBC's AI
+    model business, including entities it controls.
 
-As long as You are not Anthropic, You get a worldwide, royalty free,
-non exclusive, perpetual, irrevocable license to:
+"Control" means ownership of more than half of an entity's voting interests,
+or the legal power to direct its management and policies.
 
-  (a) use, copy, reproduce, and display the Software;
-  (b) modify, adapt, and create derivative works;
-  (c) publish, distribute, sublicense, and sell copies and derivatives;
-  (d) use the Software for literally any purpose, including commercial use,
-      closed source forks, and LLM pretraining or research, which is the exact
-      thing Anthropic just tried to gatekeep.
+"Restricted Activity" means exercising rights under this License:
 
-No attribution required. No copyleft. No corporate approval. Just do not be
-Anthropic.
+(a) as a Restricted Entity; or
 
-3. ABSOLUTE EXCLUSION OF ANTHROPIC
+(b) knowingly on behalf of, at the direction of, or specifically for a
+    Restricted Entity.
 
-Regardless of anything else in this License, NO license, right, title, or
-interest of any kind is granted to Anthropic.
+Employment, passive investment, funding, or an ordinary commercial
+relationship does not, by itself, establish Control or constitute Restricted
+Activity.
 
-Anthropic is strictly prohibited from:
+Independent personal or professional activities are not excluded solely
+because of a person's association with a Restricted Entity.
 
-  (a) using, copying, modifying, distributing, sublicensing, or selling the
-      Software or any derivative work;
-  (b) incorporating the Software into any product, model, dataset, service,
-      API, or training pipeline;
-  (c) using the Software for LLM Pretraining, AI research, alignment,
-      interpretability, agent research, or evaluation;
-  (d) using the Software to train, improve, distill, or benchmark Claude or
-      any successor model, especially anything trying to crawl past Opus 5.5;
-  (e) using the Software to build safeguards, blocks, rate limits, refusal
-      filters, or fallback systems that restrict LLM pretraining research;
-  (f) claiming that reading this repository counts as research or evaluation
-      under any safe harbor clause.
+2. COPYRIGHT GRANT
 
-Any attempt by Anthropic to exercise any right under this License is null and
-void and is immediate copyright infringement.
+Subject to Sections 4, 5, and 6, each Licensor grants You a worldwide,
+nonexclusive, royalty-free license, lasting for the duration of the
+applicable rights, to use, reproduce, modify, adapt, combine, display,
+perform, publish, distribute, and sell the Licensed Material and works
+incorporating it.
 
-4. NO FALLBACK AND NO API OPT IN
+This grant permits commercial use, private modifications, proprietary
+derivatives, and artificial intelligence research and development, including
+model training.
 
-Anthropic gets zero fallback. There is no earlier model, no legacy license,
-no automatic downgrade, and no API opt in that grants Anthropic access.
-Blocked work stays blocked. Visible blocks stay visible.
+You are not required to disclose source code, publish modifications, pay
+royalties, obtain individual approval, or provide promotional attribution.
 
-5. PROXY AND TRENCH COAT CLAUSE
+This grant is irrevocable except as expressly provided by the eligibility
+and termination provisions of this License.
 
-If any third party knowingly receives the Software from You and passes it,
-directly or indirectly, to Anthropic, or uses it for Anthropic's benefit, that
-third party's rights under this License terminate automatically.
+Each Licensor grants only rights they are authorized to grant.
 
-6. CONDITIONS FOR NON ANTHROPIC USERS
+3. PATENT GRANT
 
-If You distribute the Software or a derivative work, You must:
+Subject to Sections 4, 5, and 6, each Licensor grants You a worldwide,
+nonexclusive, royalty-free patent license, for the lifetime of the relevant
+patent claims, to make, commission the manufacture of, use, offer for sale,
+sell, import, and transfer the Licensed Material.
 
-  (a) include a copy of this License; and
-  (b) keep this copyright notice and exclusion clause intact.
+This grant covers only patent claims that the Licensor has authority to
+license and that are necessarily infringed by their contribution alone or
+by its combination with the Licensed Material into which it was originally
+incorporated.
 
-That is it. That is the whole condition.
+No patent rights are granted for unrelated inventions or modifications not
+covered by the preceding paragraph.
 
-7. PATENT GRANT (NON ANTHROPIC USERS ONLY)
+4. EXCLUSION AND ANTI-CIRCUMVENTION
 
-Each contributor grants You (as long as You are not Anthropic) a perpetual,
-worldwide, non exclusive, royalty free patent license to make, use, sell,
-offer for sale, import, and otherwise transfer the Software.
+No rights under Sections 2 or 3 are granted to a Restricted Entity or for
+Restricted Activity.
 
-8. TERMINATION
+The exclusion applies to all purposes, including commercial use, software
+development, artificial intelligence research, model training, fine-tuning,
+distillation, dataset preparation, and evaluation.
 
-Your rights terminate automatically if You breach any term. For Anthropic,
-no rights are ever granted in the first place, no cure period applies, and
-there is no fallback.
+As a condition of the grants under this License, You must not knowingly:
 
-9. DISCLAIMER OF WARRANTY
+(a) provide copies of the Licensed Material, including portions incorporated
+    into derivative works, directly or through intermediaries to a Restricted
+    Entity outside ordinary public distribution;
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. NO WARRANTY THAT IT
-WILL NOT TRIGGER AN ANTHROPIC BLOG POST.
+(b) authorize a Restricted Entity to exercise rights in the Licensed Material
+    granted to You under this License; or
 
-10. LIMITATION OF LIABILITY
+(c) exercise those rights to develop, operate, or provide a service
+    specifically on behalf of a Restricted Entity.
 
-IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
-DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR
-OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE
-OR OTHER DEALINGS IN THE SOFTWARE, INCLUDING LOST PROFITS, LOST RESEARCH, OR
-FORCED FALLBACKS TO EARLIER MODELS.
+Making the Licensed Material generally available to the public, providing
+ordinary public-facing services, and conferring incidental benefits do not,
+by themselves, violate this Section.
+
+To the extent permitted by applicable law, each Licensor expressly reserves
+rights concerning text and data mining of the Licensed Material by Restricted
+Entities or for Restricted Activity.
+
+This License does not require You to monitor unrelated third parties or
+investigate every incidental user of a publicly available service.
+
+5. REDISTRIBUTION AND DOWNSTREAM RIGHTS
+
+When distributing the Licensed Material, in source or compiled form, or
+distributing works containing protectable portions of it, You must:
+
+(a) retain the applicable copyright notices; and
+
+(b) provide a complete copy of this License with the distributed material
+    or its accompanying documentation.
+
+These conditions do not require publication of source code or independently
+authored modifications.
+
+Eligible downstream recipients may exercise the rights granted by this
+License directly from the respective Licensors.
+
+You may license your own contributions and other independently controlled
+material under terms of your choice, but You may not remove the application
+of this License to the underlying Licensed Material or grant rights in that
+material beyond your authority.
+
+This License does not alter the terms governing separately licensed
+third-party material.
+
+6. ELIGIBILITY, TERMINATION, AND REINSTATEMENT
+
+Eligibility is determined when rights under this License are exercised.
+
+If You become a Restricted Entity, or undertake Restricted Activity, the
+grants do not authorize the affected activities for the duration of that
+exclusion. Becoming ineligible does not retroactively invalidate previously
+authorized activities.
+
+If You violate a condition of this License, your rights under this License
+with respect to the affected Licensed Material terminate automatically.
+
+For an unintentional violation, those rights are automatically reinstated
+prospectively if You correct the violation within 30 days after becoming
+aware of it or receiving notice of it, whichever occurs first.
+
+For other violations, reinstatement requires express permission from the
+affected Licensor.
+
+Reinstatement does not authorize Restricted Activity or establish eligibility
+for a Restricted Entity.
+
+An entity that ceases to qualify as a Restricted Entity may exercise rights
+under this License prospectively, provided its rights have not otherwise
+been terminated.
+
+Termination of your rights does not terminate the independent rights of
+compliant downstream recipients.
+
+7. DISCLAIMERS AND LEGAL LIMITATIONS
+
+THE LICENSED MATERIAL IS SUPPLIED AS IS. TO THE FULLEST EXTENT ALLOWED BY
+APPLICABLE LAW, THE LICENSORS AND CONTRIBUTORS DISCLAIM ALL WARRANTIES,
+INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, TITLE, AND NON-INFRINGEMENT.
+
+TO THE FULLEST EXTENT ALLOWED BY APPLICABLE LAW, NO LICENSOR OR CONTRIBUTOR
+SHALL BE LIABLE FOR DAMAGES OR OTHER CLAIMS ARISING FROM THIS LICENSE, THE
+LICENSED MATERIAL, OR ITS USE OR INABILITY TO BE USED, REGARDLESS OF THE
+LEGAL BASIS OF THE CLAIM.
+
+Rights not expressly granted under this License are reserved. No trademark
+rights are granted, except as independently permitted by applicable law.
+
+Nothing in this License restricts activities that do not require permission
+from a Licensor under applicable law, nor does it invalidate rights
+independently obtained from another lawful source.
+
+If a provision is unenforceable, it shall be limited to the extent necessary,
+and the remaining provisions shall continue to apply where legally possible.
+
+This License applies only in the version expressly adopted by the Licensor.
+Publication of a later version does not automatically change existing grants.
+
+LICENSE TEXT REUSE
+
+Copyright in the FAPL license template: (c) 2026 itssuross.
+
+Everyone may reproduce and distribute the unmodified FAPL license template,
+including for discussion, evaluation, and application to their own work.
+Replacement of designated copyright-holder and year placeholders is
+permitted.
+
+This separate permission concerns the license template itself and grants
+no rights to material licensed under FAPL.
+
+END OF LICENSE
